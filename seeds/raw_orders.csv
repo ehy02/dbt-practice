@@ -1,0 +1,9 @@
+id,customer_id,amount,status,ordered_at
+101,1,25000,completed,2024-02-01
+102,1,13000,completed,2024-02-20
+103,2,47000,shipped,2024-03-01
+104,3,8000,cancelled,2024-03-05
+105,3,62000,completed,2024-03-10
+106,4,19000,completed,2024-03-15
+107,5,33000,pending,2024-04-01
+108,2,9500,completed,2024-04-03

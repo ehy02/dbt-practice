@@ -1,0 +1,29 @@
+name: 'dbt_practice'
+version: '1.0.0'
+config-version: 2
+
+# dbt가 프로파일을 찾을 이름 (profiles.yml의 키와 일치해야 함)
+profile: 'dbt_practice'
+
+# 모델 파일 경로
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+# 빌드 결과물 저장 경로
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# 모델별 설정
+models:
+  dbt_practice:
+    staging:        # models/staging/ 폴더
+      +materialized: view       # staging은 VIEW로 생성
+      +schema: staging
+    marts:          # models/marts/ 폴더
+      +materialized: table      # marts는 TABLE로 생성
+      +schema: marts

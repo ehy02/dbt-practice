@@ -1,0 +1,6 @@
+id,name,email,country,created_at
+1,Alice Kim,alice@example.com,KR,2024-01-05
+2,Bob Lee,bob@example.com,US,2024-01-10
+3,Carol Park,carol@example.com,KR,2024-02-01
+4,Dan Choi,dan@example.com,JP,2024-02-14
+5,Eve Jung,eve@example.com,US,2024-03-08

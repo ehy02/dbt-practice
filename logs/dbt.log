@@ -1,0 +1,86 @@
+[0m20:54:09.484122 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c0d8190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d15c490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d15c2b0>]}
+
+
+============================== 20:54:09.487332 | 57ac534d-835b-4ec5-8258-0e4316f60db3 ==============================
+[0m20:54:09.487332 [info ] [MainThread]: Running with dbt=1.10.20
+[0m20:54:09.487704 [debug] [MainThread]: running dbt with arguments {'empty': 'None', 'log_path': '/Users/admin/Desktop/dbt_practice/logs', 'use_colors': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'version_check': 'True', 'write_json': 'True', 'debug': 'False', 'profiles_dir': '/Users/admin/Desktop/dbt_practice', 'warn_error': 'None', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'no_print': 'None', 'log_cache_events': 'False', 'printer_width': '80', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'static_parser': 'True', 'quiet': 'False', 'fail_fast': 'False', 'indirect_selection': 'eager'}
+[0m20:54:09.497627 [info ] [MainThread]: dbt version: 1.10.20
+[0m20:54:09.499737 [info ] [MainThread]: python version: 3.9.6
+[0m20:54:09.499990 [info ] [MainThread]: python path: /Library/Developer/CommandLineTools/usr/bin/python3
+[0m20:54:09.500193 [info ] [MainThread]: os info: macOS-26.3.1-arm64-arm-64bit
+[0m20:54:10.492869 [info ] [MainThread]: Using profiles dir at /Users/admin/Desktop/dbt_practice
+[0m20:54:10.493207 [info ] [MainThread]: Using profiles.yml file at /Users/admin/Desktop/dbt_practice/profiles.yml
+[0m20:54:10.493421 [info ] [MainThread]: Using dbt_project.yml file at /Users/admin/Desktop/dbt_practice/dbt_project.yml
+[0m20:54:10.494808 [info ] [MainThread]: adapter type: duckdb
+[0m20:54:10.495021 [info ] [MainThread]: adapter version: 1.10.0
+[0m20:54:10.561003 [info ] [MainThread]: Configuration:
+[0m20:54:10.561356 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:54:10.561555 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:54:10.561741 [info ] [MainThread]: Required dependencies:
+[0m20:54:10.562016 [debug] [MainThread]: Executing "git --help"
+[0m20:54:10.579448 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:54:10.580212 [debug] [MainThread]: STDERR: "b''"
+[0m20:54:10.580488 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:54:10.580834 [info ] [MainThread]: Connection:
+[0m20:54:10.581119 [info ] [MainThread]:   database: dev
+[0m20:54:10.581298 [info ] [MainThread]:   schema: main
+[0m20:54:10.581473 [info ] [MainThread]:   path: dev.duckdb
+[0m20:54:10.581657 [info ] [MainThread]:   config_options: None
+[0m20:54:10.581826 [info ] [MainThread]:   extensions: None
+[0m20:54:10.581999 [info ] [MainThread]:   settings: {}
+[0m20:54:10.582197 [info ] [MainThread]:   external_root: .
+[0m20:54:10.582364 [info ] [MainThread]:   use_credential_provider: None
+[0m20:54:10.582541 [info ] [MainThread]:   attach: None
+[0m20:54:10.582701 [info ] [MainThread]:   filesystems: None
+[0m20:54:10.582865 [info ] [MainThread]:   remote: None
+[0m20:54:10.583034 [info ] [MainThread]:   plugins: None
+[0m20:54:10.583201 [info ] [MainThread]:   disable_transactions: False
+[0m20:54:10.583629 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m20:54:10.658734 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m20:54:10.691045 [debug] [MainThread]: Using duckdb connection "debug"
+[0m20:54:10.691322 [debug] [MainThread]: On debug: select 1 as id
+[0m20:54:10.691507 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:54:10.698481 [debug] [MainThread]: SQL status: OK in 0.007 seconds
+[0m20:54:10.699072 [debug] [MainThread]: On debug: Close
+[0m20:54:10.699305 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:54:10.699516 [info ] [MainThread]: [32mAll checks passed![0m
+[0m20:54:10.701742 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 1.2676876, "process_in_blocks": "0", "process_kernel_time": 0.257027, "process_mem_max_rss": "131874816", "process_out_blocks": "0", "process_user_time": 1.181936}
+[0m20:54:10.702052 [debug] [MainThread]: Command `dbt debug` succeeded at 20:54:10.701991 after 1.27 seconds
+[0m20:54:10.702264 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m20:54:10.702491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c0d8190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d3385b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d0f5640>]}
+[0m20:54:10.702769 [debug] [MainThread]: Flushing usage events
+[0m20:54:11.585516 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:54:58.451886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10865f0a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096cecd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1096ceaf0>]}
+
+
+============================== 20:54:58.454446 | 1f3773c6-5908-4e1a-945f-45dbc74bcb3e ==============================
+[0m20:54:58.454446 [info ] [MainThread]: Running with dbt=1.10.20
+[0m20:54:58.454794 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'profiles_dir': '/Users/admin/Desktop/dbt_practice', 'use_colors': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'target_path': 'None', 'empty': 'None', 'invocation_command': 'dbt docs serve', 'printer_width': '80', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'debug': 'False', 'introspect': 'True', 'log_cache_events': 'False', 'log_path': '/Users/admin/Desktop/dbt_practice/logs', 'log_format': 'default', 'quiet': 'False', 'cache_selected_only': 'False', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True'}
+[0m20:54:58.645588 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1f3773c6-5908-4e1a-945f-45dbc74bcb3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106df2940>]}
+[0m20:54:58.682962 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1f3773c6-5908-4e1a-945f-45dbc74bcb3e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1098caee0>]}
+[0m20:54:58.690824 [error] [MainThread]: Encountered an error:
+[Errno 2] No such file or directory: '/Users/admin/Desktop/dbt_practice/target'
+[0m20:54:58.696428 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/cli/requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/cli/requires.py", line 272, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/cli/requires.py", line 317, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/cli/requires.py", line 364, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/cli/main.py", line 307, in docs_serve
+    results = task.run()
+  File "/Users/admin/Library/Python/3.9/lib/python/site-packages/dbt/task/docs/serve.py", line 15, in run
+    os.chdir(self.config.project_target_path)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/admin/Desktop/dbt_practice/target'
+
+[0m20:54:58.698181 [debug] [MainThread]: Resource report: {"command_name": "serve", "command_success": false, "command_wall_clock_time": 0.29036763, "process_in_blocks": "0", "process_kernel_time": 0.115959, "process_mem_max_rss": "121929728", "process_out_blocks": "0", "process_user_time": 0.987841}
+[0m20:54:58.698599 [debug] [MainThread]: Command `dbt docs serve` failed at 20:54:58.698532 after 0.29 seconds
+[0m20:54:58.698848 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10865f0a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109955550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109960850>]}
+[0m20:54:58.699106 [debug] [MainThread]: Flushing usage events
+[0m20:54:59.550319 [debug] [MainThread]: An error was encountered while trying to flush usage events

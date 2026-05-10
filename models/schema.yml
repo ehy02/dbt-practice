@@ -1,0 +1,81 @@
+version: 2
+
+# ============================================================
+# [개념] schema.yml
+#   - 모델에 대한 문서(description)와 테스트(tests)를 정의
+#   - dbt test 명령으로 데이터 품질을 자동 검증
+# ============================================================
+
+models:
+
+  # ── Staging 모델 ──────────────────────────────────────────
+
+  - name: stg_customers
+    description: "raw_customers 시드 데이터를 클렌징한 staging 모델"
+    columns:
+      - name: customer_id
+        description: "고객 고유 ID"
+        tests:
+          - unique          # 중복 없어야 함
+          - not_null        # NULL 없어야 함
+
+      - name: email
+        description: "고객 이메일 (소문자 정규화)"
+        tests:
+          - not_null
+
+      - name: country
+        description: "고객 국가 코드"
+        tests:
+          - accepted_values:    # 허용된 값만 존재해야 함
+              values: ['KR', 'US', 'JP', 'CN', 'DE']
+
+  - name: stg_orders
+    description: "raw_orders 시드 데이터를 클렌징한 staging 모델"
+    columns:
+      - name: order_id
+        description: "주문 고유 ID"
+        tests:
+          - unique
+          - not_null
+
+      - name: customer_id
+        description: "고객 ID (stg_customers 참조)"
+        tests:
+          - not_null
+          - relationships:      # 참조 무결성 검사
+              to: ref('stg_customers')
+              field: customer_id
+
+      - name: status
+        description: "주문 상태"
+        tests:
+          - accepted_values:
+              values: ['pending', 'shipped', 'completed', 'cancelled']
+
+      - name: amount
+        description: "주문 금액 (원)"
+        tests:
+          - not_null
+
+  # ── Mart 모델 ─────────────────────────────────────────────
+
+  - name: customers
+    description: "고객별 주문 집계 및 등급이 포함된 최종 마트 테이블"
+    columns:
+      - name: customer_id
+        description: "고객 고유 ID"
+        tests:
+          - unique
+          - not_null
+
+      - name: customer_tier
+        description: "고객 등급 (VIP / REGULAR / NEW)"
+        tests:
+          - accepted_values:
+              values: ['VIP', 'REGULAR', 'NEW']
+
+      - name: total_orders
+        description: "총 주문 수 (주문 없으면 0)"
+        tests:
+          - not_null

@@ -1,0 +1,34 @@
+# profiles.yml은 보통 ~/.dbt/profiles.yml에 위치함
+# 로컬 테스트용으로 여기에 예시를 둠
+#
+# 실제 사용 시 ~/.dbt/profiles.yml 에 복사해서 사용
+#
+# [지원 어댑터]
+#   - DuckDB (로컬 실습 추천)
+#   - PostgreSQL
+#   - BigQuery
+#   - Snowflake
+#   - Redshift
+
+# ─── DuckDB 예시 (로컬에서 바로 실행 가능, pip install dbt-duckdb) ───
+dbt_practice:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: dev.duckdb      # 로컬 파일로 DB 생성
+      threads: 4
+
+# ─── PostgreSQL 예시 ────────────────────────────────────────────────
+# dbt_practice:
+#   target: dev
+#   outputs:
+#     dev:
+#       type: postgres
+#       host: localhost
+#       port: 5432
+#       user: my_user
+#       password: my_password
+#       dbname: my_database
+#       schema: public
+#       threads: 4

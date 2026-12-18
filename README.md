@@ -3,7 +3,7 @@
 ## 프로젝트 구조
 123456768789
 ```
-dbt_practice/
+dbt_practice/ 
 ├── dbt_project.yml          # 프로젝트 설정 (필수)
 ├── profiles.yml             # DB 연결 정보 (보통 ~/.dbt/에 위치)
 │
